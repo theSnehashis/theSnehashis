@@ -1,6 +1,6 @@
 
 <!-- =====================================================
-     SNEHASHIS DALUI | PREMIUM GITHUB PROFILE
+     SNEHASHIS DALUI | GITHUB PROFILE
      GitHub: https://github.com/theSnehashis
 ====================================================== -->
 
