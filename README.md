@@ -102,7 +102,17 @@ Hi! I'm **Snehashis Dalui**, a BCA student passionate about software development
 
 <div align="center">
 
-<img width="100%" src="./github-metrics.svg" alt="GitHub statistics and contribution activity" />
+<img
+  width="49%"
+  src="https://raw.githubusercontent.com/theSnehashis/theSnehashis/main/profile/stats.svg"
+  alt="GitHub Statistics"
+/>
+
+<img
+  width="49%"
+  src="https://raw.githubusercontent.com/theSnehashis/theSnehashis/main/profile/top-langs.svg"
+  alt="Most Used Programming Languages"
+/>
 
 </div>
 
