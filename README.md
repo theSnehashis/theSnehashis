@@ -138,18 +138,6 @@ Hi! I'm **Snehashis Dalui**, a BCA student passionate about software development
 
 ---
 
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<a href="https://github.com/theSnehashis?tab=achievements">
-<img src="https://img.shields.io/badge/View%20GitHub%20Achievements-7047D7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub achievements" />
-</a>
-
-</div>
-
----
-
 ## 🎯 Current Focus
 
 - Strengthening Java and backend development
