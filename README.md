@@ -1,22 +1,22 @@
 
 <!-- =====================================================
-     SNEHASHIS DALUI | PREMIUM GITHUB PROFILE README
+     SNEHASHIS DALUI | PREMIUM GITHUB PROFILE
      GitHub: https://github.com/theSnehashis
 ====================================================== -->
 
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,50:202B5C,100:7047D7&height=220&section=header&text=SNEHASHIS%20DALUI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%7C%20BCA%20Student&descSize=17&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,50:202B5C,100:7047D7&height=220&section=header&text=SNEHASHIS%20DALUI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%7C%20BCA%20Student&descSize=17&descAlignY=58&animation=fadeIn" alt="Snehashis Dalui GitHub profile header" />
 
 </div>
 
 <!-- TYPING INTRO -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=9B8CFF&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Python+Enthusiast;Frontend+Web+Developer;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Digital+Solutions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=9B8CFF&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Python+Enthusiast;Frontend+Web+Developer;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Digital+Solutions" alt="Typing introduction" />
 
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=theSnehashis&label=PROFILE+VIEWS&color=7047D7&style=for-the-badge" alt="Profile views" />
 
@@ -51,25 +51,25 @@ Hi! I'm **Snehashis Dalui**, a BCA student passionate about software development
 ### Programming Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,php&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,php&theme=dark" alt="Programming languages" />
 </p>
 
 ### Web Development
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" alt="Web development technologies" />
 </p>
 
 ### Backend & Database
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=java,mysql,php&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,mysql,php&theme=dark" alt="Backend and database technologies" />
 </p>
 
 ### Tools & Platforms
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,linux&theme=dark" alt="Development tools" />
 </p>
 
 ---
@@ -91,20 +91,18 @@ Hi! I'm **Snehashis Dalui**, a BCA student passionate about software development
 <div align="center">
 
 <a href="https://github.com/theSnehashis?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20All%20Repositories-7047D7?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+<img src="https://img.shields.io/badge/Explore%20All%20Repositories-7047D7?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
 </a>
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Statistics & Contribution Activity
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=theSnehashis&show_icons=true&theme=tokyonight&bg_color=080B1A&title_color=9B8CFF&icon_color=9B8CFF&text_color=C9D1D9&border_color=202B5C&hide_border=false&include_all_commits=true" alt="GitHub statistics" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theSnehashis&layout=compact&theme=tokyonight&bg_color=080B1A&title_color=9B8CFF&text_color=C9D1D9&border_color=202B5C&langs_count=8" alt="Most used languages" />
+<img width="100%" src="./github-metrics.svg" alt="GitHub statistics and contribution activity" />
 
 </div>
 
@@ -114,17 +112,7 @@ Hi! I'm **Snehashis Dalui**, a BCA student passionate about software development
 
 <div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com?user=theSnehashis&theme=tokyonight&background=080B1A&ring=9B8CFF&fire=7047D7&currStreakLabel=9B8CFF&sideLabels=C9D1D9&dates=8B949E&hide_border=false" alt="GitHub streak statistics" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=theSnehashis&bg_color=080B1A&color=C9D1D9&line=8B7BFF&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20ACTIVITY" alt="Contribution activity graph" />
+<img width="75%" src="https://streak-stats.demolab.com?user=theSnehashis&theme=tokyonight&background=080B1A&ring=9B8CFF&fire=7047D7&currStreakLabel=9B8CFF&sideLabels=C9D1D9&dates=8B949E&hide_border=false" alt="GitHub contribution streak" />
 
 </div>
 
@@ -183,10 +171,6 @@ Hi! I'm **Snehashis Dalui**, a BCA student passionate about software development
 <img src="https://img.shields.io/badge/Portfolio-Visit-7047D7?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" />
 </a>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
 </div>
 
 ---
@@ -197,6 +181,6 @@ Hi! I'm **Snehashis Dalui**, a BCA student passionate about software development
 
 **"Consistency, curiosity, and code — one step closer every day."**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7047D7,50:202B5C,100:080B1A&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7047D7,50:202B5C,100:080B1A&height=120&section=footer" alt="Footer banner" />
 
 </div>
