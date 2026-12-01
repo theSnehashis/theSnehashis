@@ -1,134 +1,144 @@
 
 <!-- =====================================================
-     SNEHASHIS DALUI | GITHUB PROFILE
+     SNEHASHIS DALUI | MIDNIGHT CARBON GITHUB PROFILE
+     Theme: Graphite / Electric Cyan
      GitHub: https://github.com/theSnehashis
 ====================================================== -->
 
-<!-- ANIMATED HEADER -->
+<!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,50:202B5C,100:7047D7&height=220&section=header&text=SNEHASHIS%20DALUI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%7C%20BCA%20Student&descSize=17&descAlignY=58&animation=fadeIn" alt="Snehashis Dalui GitHub profile header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:05080F,45:10232D,100:00B8D9&height=230&section=header&text=SNEHASHIS%20DALUI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPMENT%20%7C%20JAVA%20%7C%20PYTHON%20%7C%20WEB&descSize=14&descAlignY=60&animation=fadeIn" alt="Snehashis Dalui" />
 
-</div>
+<br/>
 
-<!-- TYPING INTRO -->
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=9B8CFF&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Python+Enthusiast;Frontend+Web+Developer;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Digital+Solutions" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00D9F5&center=true&vCenter=true&width=750&lines=Aspiring+Software+Engineer;Java+Backend+Developer;Python+Enthusiast;Frontend+Web+Developer;Building+Things+That+Matter" alt="Typing introduction" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=theSnehashis&label=PROFILE+VIEWS&color=7047D7&style=for-the-badge" alt="Profile views" />
-
-<img src="https://img.shields.io/github/followers/theSnehashis?label=Followers&style=for-the-badge&color=202B5C&labelColor=080B1A" alt="GitHub followers" />
-
-<img src="https://img.shields.io/github/stars/theSnehashis?label=Total%20Stars&style=for-the-badge&color=7047D7&labelColor=080B1A" alt="GitHub stars" />
+<img src="https://komarev.com/ghpvc/?username=theSnehashis&label=PROFILE+VIEWS&color=00B8D9&style=flat-square" alt="Profile views" />
+&nbsp;
+<img src="https://img.shields.io/github/followers/theSnehashis?label=FOLLOWERS&style=flat-square&color=00B8D9&labelColor=101820" alt="GitHub followers" />
+&nbsp;
+<img src="https://img.shields.io/github/stars/theSnehashis?label=STARS&style=flat-square&color=00B8D9&labelColor=101820" alt="GitHub stars" />
 
 </div>
 
+<br/>
+
 ---
 
-## 👨‍💻 About Me
+## `01` / ABOUT ME
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation" />
+<div align="center">
 
-Hi! I'm **Snehashis Dalui**, a BCA student passionate about software development and technology.
+### Building. Learning. Improving.
 
-- 🎓 Currently pursuing **Bachelor of Computer Applications (BCA)**
-- 💻 Interested in **Software Engineering and Backend Development**
-- ☕ Working with **Java, JSP, Servlets, JDBC and MySQL**
-- 🌐 Learning and building projects with **HTML, CSS and JavaScript**
-- 🐍 Exploring **Python and its applications**
-- 📚 Continuously improving my programming and problem-solving skills
-- 🚀 Focused on building practical projects and growing as a developer
+</div>
+
+<img align="right" width="270" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation" />
+
+Hi, I'm **Snehashis Dalui** — a BCA student interested in software engineering, programming and building practical digital solutions.
+
+- 🎓 BCA Student
+- 💻 Aspiring Software Engineer
+- ☕ Java Backend Development
+- 🐍 Python Programming
+- 🌐 Frontend Web Development
+- 🗄️ SQL & MySQL
+- 🚀 Learning through hands-on projects
+
+I enjoy exploring technologies, solving programming problems and turning ideas into functional applications.
 
 <br clear="right"/>
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## `02` / TECHNOLOGIES
 
 ### Programming Languages
 
-<p align="left">
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,php&theme=dark" alt="Programming languages" />
-</p>
+
+</div>
 
 ### Web Development
 
-<p align="left">
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" alt="Web development technologies" />
-</p>
+
+</div>
 
 ### Backend & Database
 
-<p align="left">
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=java,mysql,php&theme=dark" alt="Backend and database technologies" />
-</p>
 
-### Tools & Platforms
+</div>
 
-<p align="left">
+### Tools & Development Environment
+
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,linux&theme=dark" alt="Development tools" />
-</p>
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## `03` / SELECTED PROJECTS
 
-| Project | Description | Technologies |
-|---|---|---|
-| **Student Management System** | Student records, login and CRUD operations | Java, JSP, Servlets, JDBC, MySQL |
-| **Weather App** | Weather information using a weather API | Python, Tkinter, API |
-| **Typing Speed Test** | Measures typing speed, accuracy and time | Python, Tkinter |
-| **Stone Paper Scissors** | Interactive desktop game with scoreboard | Python, CustomTkinter |
-| **Tic Tac Toe** | Interactive two-player desktop game | Python, Tkinter |
+A collection of projects built while exploring programming and application development.
+
+| Project | Overview | Tech Stack |
+|:--|:--|:--|
+| **Student Management System** | Student records, authentication and CRUD operations | Java, JSP, Servlets, JDBC, MySQL |
+| **Weather App** | Desktop weather application using an API | Python, Tkinter |
+| **Typing Speed Test** | Typing speed, accuracy and time measurement | Python, Tkinter |
+| **Stone Paper Scissors** | Interactive game with scoreboard and history | Python, CustomTkinter |
+| **Tic Tac Toe** | Two-player desktop game | Python, Tkinter |
 | **C To-Do List** | Task management with priorities and due dates | C |
 | **Snake Game** | Classic snake game | C |
 | **Calculator** | Responsive web calculator | HTML, CSS, JavaScript |
-| **Hand Gesture Volume Controller** | Controls system volume using hand gestures | Python, OpenCV, MediaPipe |
+| **Hand Gesture Volume Controller** | Gesture-based system volume control | Python, OpenCV, MediaPipe |
 
 <div align="center">
 
 <a href="https://github.com/theSnehashis?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20All%20Repositories-7047D7?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-00B8D9?style=for-the-badge&logo=github&logoColor=071018&labelColor=00B8D9" alt="Explore projects" />
 </a>
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics & Contribution Activity
+## `04` / GITHUB STATISTICS
 
 <div align="center">
 
-<img
-  width="49%"
-  src="https://raw.githubusercontent.com/theSnehashis/theSnehashis/main/profile/stats.svg"
-  alt="GitHub Statistics"
-/>
+<img width="49%" src="https://raw.githubusercontent.com/theSnehashis/theSnehashis/main/profile/stats.svg" alt="GitHub statistics" />
 
-<img
-  width="49%"
-  src="https://raw.githubusercontent.com/theSnehashis/theSnehashis/main/profile/top-langs.svg"
-  alt="Most Used Programming Languages"
-/>
+<img width="49%" src="https://raw.githubusercontent.com/theSnehashis/theSnehashis/main/profile/top-langs.svg" alt="Most used programming languages" />
 
 </div>
 
 ---
 
-## 🔥 GitHub Contribution Streak
+## `05` / CONTRIBUTION STREAK
 
 <div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com?user=theSnehashis&theme=tokyonight&background=080B1A&ring=9B8CFF&fire=7047D7&currStreakLabel=9B8CFF&sideLabels=C9D1D9&dates=8B949E&hide_border=false" alt="GitHub contribution streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=theSnehashis&theme=tokyonight&background=080B1A&ring=00D9F5&fire=00B8D9&currStreakLabel=00D9F5&sideLabels=C9D1D9&dates=8B949E&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## `06` / CONTRIBUTION SNAKE
 
 <div align="center">
 
@@ -138,47 +148,64 @@ Hi! I'm **Snehashis Dalui**, a BCA student passionate about software development
 
 ---
 
-## 🎯 Current Focus
+## `07` / CURRENT FOCUS
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/JAVA-00B8D9?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/PYTHON-00B8D9?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-00B8D9?style=flat-square&logo=googlechrome&logoColor=white" alt="Web development" />
+<img src="https://img.shields.io/badge/DSA-00B8D9?style=flat-square&logo=leetcode&logoColor=white" alt="Data structures and algorithms" />
+
+</div>
 
 - Strengthening Java and backend development
 - Improving Python programming skills
 - Learning Data Structures and Algorithms
 - Exploring full-stack web development
-- Building real-world projects
-- Improving problem-solving abilities
+- Building practical software projects
+- Developing problem-solving abilities
 
 ---
 
-## 🤝 Connect With Me
+## `08` / CONNECT
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/snehashisdalui/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-
+&nbsp;
 <a href="https://github.com/theSnehashis">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-
+&nbsp;
 <a href="https://x.com/snehashis_io">
-<img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+<img src="https://img.shields.io/badge/FOLLOW%20ON%20X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
 </a>
-
+&nbsp;
 <a href="https://snehashisdalui.netlify.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit-7047D7?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" />
+<img src="https://img.shields.io/badge/PORTFOLIO-00B8D9?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" />
 </a>
 
 </div>
+
+<br/>
 
 ---
 
 <div align="center">
 
-### 💜 Thanks for visiting my profile!
+### THANK YOU FOR VISITING
 
-**"Consistency, curiosity, and code — one step closer every day."**
+**Code with curiosity. Build with purpose. Improve every day.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7047D7,50:202B5C,100:080B1A&height=120&section=footer" alt="Footer banner" />
+<br/>
+
+<img src="https://img.shields.io/badge/BUILT%20WITH-PASSION-00B8D9?style=flat-square" alt="Built with passion" />
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00B8D9,50:10232D,100:05080F&height=120&section=footer" alt="Footer" />
 
 </div>
