@@ -165,7 +165,7 @@ Hi! I'm **Snehashis Dalui**, a BCA student passionate about software development
 <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
 </a>
 
-<a href="https://snehashis-portfolio-dev.netlify.app">
+<a href="https://snehashisdalui.netlify.app">
 <img src="https://img.shields.io/badge/Portfolio-Visit-7047D7?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" />
 </a>
 
